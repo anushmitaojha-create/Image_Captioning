@@ -1,0 +1,22 @@
+# Data & generated artifacts
+dataset/
+outputs/
+model/
+*.pkl
+*.keras
+*.h5
+cleaned_captions.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
