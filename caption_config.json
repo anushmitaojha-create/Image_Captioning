@@ -1,0 +1,11 @@
+{
+    "max_length": 39,
+    "vocab_size": 7733,
+    "image_feature_size": 2048,
+    "image_size": [
+        299,
+        299
+    ],
+    "start_token": "startseq",
+    "end_token": "endseq"
+}
